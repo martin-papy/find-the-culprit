@@ -1,3 +1,7 @@
+## Version 3.3.1
+
+- Fix crash during a binary search step on hosts (e.g. The Forge) that drop deactivated modules from `game.modules`. The run snapshot now persists each module's title and resolves titles without assuming the module is still present in the live collection.
+
 ## Version 3.3.0
 
 - Switch to `TypedObjectField`, which fixed the errors in Foundry 14.360.
